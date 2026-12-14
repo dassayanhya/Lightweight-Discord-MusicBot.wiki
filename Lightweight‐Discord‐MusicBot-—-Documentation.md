@@ -1,4 +1,3 @@
-<h1>Chaotic Music Bot — Documentation</h1>
 <p>Welcome to the official documentation for <strong>Lightweight-Discord-MusicBot</strong> (<code>Chaotic Music Bot</code>), a low-memory Node.js Discord music bot built on <code>discord.js</code> v14 and <code>@discordjs/voice</code> (with DAVE end-to-end voice encryption). It streams audio directly into voice channels without Lavalink, external databases, or API keys.</p>
 
 <hr>
